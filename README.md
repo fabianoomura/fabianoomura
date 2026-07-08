@@ -1,25 +1,27 @@
-### Oi, eu sou o Fabiano 👋
+# Olá! Eu sou Fabiano Omura 👋
 
-Administrador de formação que constrói software para operação de verdade —
-ERP, financeiro, fiscal, logística e e-commerce, com bastante IA no meio.
-Não sou dev de formação; construo porque a operação precisa (e porque é divertido).
+Transformo problemas reais de operação em soluções de software.
 
-**Coisas que construí e estão em uso hoje:**
+Atuo com desenvolvimento de integrações, automação de processos, APIs e Inteligência Artificial aplicada a negócios, com foco em ERP, e-commerce, logística e análise de dados.
 
-- 🧵 **totvs-moda-mcp** — servidor MCP que conecta o Claude ao ERP TOTVS Moda.
-  213 ferramentas, 252 testes, publicado no PyPI. Meu assistente diário:
-  "quanto vendemos hoje por canal?" e ele responde.
-- 🌳 **ERP de recreação infantil** — sistema completo do meu negócio: presença,
-  cobrança por tempo, financeiro e avisos por WhatsApp. Em produção.
-- 💳 **Conciliação financeira** — MCP que cruza Pagar.me × Shopify: recebíveis,
-  fluxo de caixa e conciliação diária.
-- 🚚 **Auditoria de frete** — cruza o que a transportadora cobrou (CT-e), o que
-  foi cobrado do cliente (NF-e) e a cotação ao vivo das transportadoras.
-- 📡 **RFID × ERP** — simulador de leitor RFID (Zebra FX7500, protocolo LLRP)
-  para integração de estoque com o TOTVS.
-- 🗂️ **Hub de operação** — plataforma interna com 17 módulos (produção, pedidos,
-  tickets, calendário…) para uma operação de moda Brasil–Barcelona.
+Grande parte dos meus projetos nasceu para resolver desafios do dia a dia e acabou evoluindo para ferramentas que hoje compartilho como open source.
 
-**Stack:** Python · TypeScript · SQL · Supabase · MCP e agentes de IA
+### Áreas de atuação
 
-Curioso, incansável e vibe coder. 😄
+* 🤖 Inteligência Artificial e MCP (Model Context Protocol)
+* 🔗 APIs e Integrações
+* 🏢 TOTVS Moda
+* 📊 Engenharia e Análise de Dados
+* 🛒 E-commerce
+* 📦 Logística
+* ⚙️ Automação de Processos
+* 🐍 Python | FastAPI | SQL | Java
+
+### Projetos em destaque
+
+* **MCP Server TOTVS Moda** — Camada de IA para interação com o ERP utilizando linguagem natural.
+* **Mooui Fretes** — Auditoria inteligente de fretes integrada ao TOTVS, Shopify e transportadoras.
+* **Mooui Cash Flow** — Consolidação de fluxo de caixa utilizando múltiplos gateways de pagamento.
+* **RFID TOTVS Moda** — Simulador e middleware para integração RFID.
+
+Sempre aberto para trocar experiências, aprender e colaborar com projetos interessantes.
